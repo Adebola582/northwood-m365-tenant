@@ -2,7 +2,7 @@
 
 > A governed Microsoft 365 Business Premium tenant for a 45-person architecture practice, covering identity, privileged access, email security, collaboration and external sharing. It was built from scratch in the admin centers, with no PowerShell.
 
-**Author:** Folorunso Sunkanmi Johnson
+**Author:** Adebola davies
 **Level:** Beginner to Intermediate | **Effort:** 10 to 15 hours over 2 weeks
 **Workloads:** Entra ID (IAM, PIM, Conditional Access) · Exchange Online · SharePoint · OneDrive · Teams
 
@@ -20,9 +20,7 @@ Northwood Architects grew from 12 to 45 staff in three years and ran on Dropbox 
 
 ![Northwood architecture](diagrams/architecture.png)
 
-![Identity flow: PIM, Conditional Access, sign-in](diagrams/identity-flow.png)
-
-Editable sources: [`diagrams/architecture.drawio`](diagrams/architecture.drawio) · [`diagrams/identity-flow.drawio`](diagrams/identity-flow.drawio)
+![Identity flow: PIM, Conditional Access, sign-in](diagrams/identity-flow.png
 
 ## 3. What was built
 
@@ -90,7 +88,4 @@ PIM requires **Microsoft Entra ID P2**. Microsoft 365 Business Premium includes 
 
 ## 10. Contact
 
-**Folorunso Sunkanmi Johnson**: [LinkedIn](https://www.linkedin.com/in/your-profile) · sukkiesincliar@gmail.com
-
----
-*This is a fictional scenario built for learning and portfolio purposes. No real client data is included, and tenant identifiers have been redacted from screenshots.*
+Adebola davies [LinkedIn](https://www.linkedin.com/in/your-profile)
